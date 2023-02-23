@@ -1,6 +1,6 @@
 # Refererences
 * ROS2 Joystick 
-  * https://github.com/ros-drivers/joystick_drivers
+  * https://github.com/ros-drivers/joystick_drivers/tree/foxy-devel/joy
 
 ## Build
 ```
