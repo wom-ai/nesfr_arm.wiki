@@ -4,7 +4,10 @@
 
 ## Build
 ```
-colcon build --symlink-install --packages-select nesfr_arm_only_description
+colcon build --symlink-install --packages-select nesfr_arm_description
+```
+```
+colcon build --symlink-install --packages-select nesfr_arm_bringup nesfr_arm_description nesfr_arm_node
 ```
 ## Launch
 ```
