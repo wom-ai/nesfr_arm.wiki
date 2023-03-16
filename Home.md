@@ -9,6 +9,9 @@ colcon build --symlink-install --packages-select nesfr_arm_description
 ```
 colcon build --symlink-install --packages-select nesfr_arm_bringup nesfr_arm_description nesfr_arm_node
 ```
+```
+colcon build --symlink-install --packages-select nesfr_arm_description nesfr_arm_bringup nesfr_arm_node nesfr_arm_only_node_py
+```
 ## Run
 ### Launch arm node, joystick and additional nodes needed (e.g. robot_state_publisher)
 ```
