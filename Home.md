@@ -1,8 +1,12 @@
 # Refererences
 * ROS2 Joystick 
   * https://github.com/ros-drivers/joystick_drivers/tree/foxy-devel/joy
-
+* `python-can`
+  * https://github.com/hardbyte/python-can
 ## Build
+```
+python3 -m pip install python-can
+```
 ```
 colcon build --symlink-install --packages-select nesfr_arm_description
 ```
@@ -23,4 +27,8 @@ ros2 launch nesfr_arm_bringup nesfr7_arm_only.launch.py
 ## Run Description Demo
 ```
 ros2 launch nesfr_arm_description view_nesfr_arm.launch.py
+```
+## Test
+```
+ros2 run joy joy_node --ros-args -r __ns:=/nesfr7_arm_00
 ```
