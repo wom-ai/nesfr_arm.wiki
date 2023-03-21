@@ -1,4 +1,6 @@
 # Refererences
+* UR Robot Arm as a Reference
+  * https://www.google.com/search?q=ur3+upper+diagram&tbm=isch&ved=2ahUKEwjwmumP7qr9AhWwklYBHdtmBmwQ2-cCegQIABAA&oq=ur3+upper+diagram&gs_lcp=CgNpbWcQAzoECCMQJ1AAWLsUYJgYaABwAHgAgAGQAYgB0gmSAQQwLjEwmAEAoAEBqgELZ3dzLXdpei1pbWfAAQE&sclient=img&ei=xvL2Y_CfMrCl2roP282Z4AY&bih=975&biw=1920#imgrc=9bJjaxHVxyxBIM
 * ROS2 Joystick 
   * https://github.com/ros-drivers/joystick_drivers/tree/foxy-devel/joy
 * `python-can`
