@@ -39,5 +39,5 @@ ros2 run joy joy_node --ros-args -r __ns:=/nesfr7_arm_00
 ```
 
 ```
-ros2 run nesfr_arm_node nesfr_arm_node --ros-args -r __ns:=nesfr7_XX
+ros2 run nesfr_arm_node nesfr_arm_node --ros-args -r __ns:=/nesfr7_XX
 ```
