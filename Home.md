@@ -10,6 +10,9 @@
 python3 -m pip install python-can
 ```
 ```
+colcon build --cmake-args -DBUILD_USER_EMAIL="jy@wom.ai" --symlink-install
+```
+```
 colcon build --symlink-install --packages-select nesfr_arm_description
 ```
 ```
