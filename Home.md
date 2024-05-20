@@ -43,6 +43,10 @@ ros2 launch nesfr_arm_description view_nesfr_arm.launch.py
 ```
 ros2 launch nesfr_arm_description view_nesfr_arm.launch.py robot_name:=nesfr7_arm_only namespace:=nesfr7_01
 ```
+## Run
+```
+ros2 launch nesfr_arm_bringup nesfr7_arm_only.launch.py namespace:=nesfr7_01
+```
 ## Test
 ```
 ros2 run joy joy_node --ros-args -r __ns:=/nesfr7_arm_00
