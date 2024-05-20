@@ -45,7 +45,7 @@ ros2 launch nesfr_arm_description view_nesfr_arm.launch.py robot_name:=nesfr7_ar
 ```
 ## Run
 ```
-ros2 launch nesfr_arm_bringup nesfr7_arm_only.launch.py namespace:=nesfr7_01
+ros2 launch nesfr_arm_bringup nesfr7_arm_only.launch.py namespace:=nesfr7_01 log_level:=info
 ```
 ## Test
 ```
